@@ -1,1 +1,4 @@
 Welcome to the smartcash wiki!
+
+
+Contribution guide: https://github.com/SmartCash/smartcash/blob/1.1/CONTRIBUTING.md
